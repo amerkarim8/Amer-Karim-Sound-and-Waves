@@ -82,7 +82,7 @@ footer{color:var(--muted);font-size:.82rem;text-align:center;padding:8px 0 24px}
 function row(t, v) { return '<tr><th>' + t + '</th><td class="num">' + v + '</td></tr>'; }
 function show(id, rows) { document.getElementById(id).innerHTML = '<table>' + rows.join('') + '</table>'; }
 function fail(id, e) { document.getElementById(id).innerHTML = '<p class="err">' + e.message + '</p>'; }
-function num(x) { return Number(x).toLocaleString('en-US', { maximumFractionDigits: 4 }); }
+function num(x) { var n = Number(x); if (n !== 0 && Math.abs(n) < 1e-4) return n.toExponential(3); return n.toLocaleString('en-US', { maximumFractionDigits: 4 }); }
 function v(id) { return document.getElementById(id).value; }
 
 function runWave() {
