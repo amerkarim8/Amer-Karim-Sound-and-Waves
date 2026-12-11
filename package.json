@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-sound-waves",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sound and waves: wave speed, resonance in open and closed pipes, beats, the decibel scale and echoes, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
